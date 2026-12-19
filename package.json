@@ -1,0 +1,15 @@
+{
+  "name": "daily-ledger",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Daily Ledger Android app wrapper",
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/filesystem": "^7.0.0",
+    "@capacitor/share": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
